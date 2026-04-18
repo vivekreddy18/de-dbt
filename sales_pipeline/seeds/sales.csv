@@ -1,0 +1,11 @@
+order_id,customer_name,customer_email,product,quantity,unit_price,order_date,region
+1001,John Smith,john@email.com,Laptop,2,899.99,2024-01-15,North
+1002,Jane Doe,jane@email.com,Mouse,1,29.99,2024-01-15,South
+1003,Bob Johnson,,Monitor,3,349.99,2024-01-16,East
+1004,Alice Brown,alice@email.com,Laptop,1,899.99,2024-01-16,
+1005,Charlie Wilson,charlie@email.com,Keyboard,5,79.99,2024-01-17,North
+1006,Diana Prince,diana@email.com,Mouse,2,29.99,2024-01-17,South
+1007,Eve Davis,,Monitor,1,349.99,2024-01-18,East
+1008,Frank Miller,frank@email.com,Keyboard,3,79.99,2024-01-18,
+1009,Grace Lee,grace@email.com,Laptop,1,899.99,2024-01-19,North
+1010,Henry Wilson,henry@email.com,Mouse,4,29.99,2024-01-19,South

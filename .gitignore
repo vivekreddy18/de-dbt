@@ -1,0 +1,6 @@
+venv/
+logs/
+*.log
+sales_pipeline/logs/
+sales_pipeline/target/
+sales_pipeline/dbt_packages/
